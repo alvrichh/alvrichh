@@ -36,7 +36,11 @@ I build software where business systems meet: SAP and ERP data, APIs, automation
 
 <br clear="right" />
 
-Projects, live apps and games: **[alvrich.vercel.app](https://alvrich.vercel.app)**
+<p align="center">
+  <a href="https://alvrich.vercel.app"><img src="./assets/portfolio-preview.png" width="85%" alt="Preview of my portfolio website, alvrich.vercel.app" /></a>
+  <br />
+  <sub><b><a href="https://alvrich.vercel.app">alvrich.vercel.app</a></b>: projects, live apps and games</sub>
+</p>
 
 <p align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
@@ -56,6 +60,16 @@ Projects, live apps and games: **[alvrich.vercel.app](https://alvrich.vercel.app
   <img src="https://img.shields.io/badge/Azure%20SQL-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure SQL" />
   <img src="https://img.shields.io/badge/Entra%20ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Entra ID" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+</p>
+
+### AI I build with
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Claude%20Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-000000?style=for-the-badge" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
 </p>
 
 ### Also worked with
