@@ -20,18 +20,19 @@
 
 ### About me
 
-I build software where business systems meet: SAP and ERP data, APIs, automation and the tools people use every day in production.
+I build the software that sits between **an operational problem** and the people living with it.
 
-- 🔗 **SAP & ERP integration**: SAP CPI iFlows and scheduled loads that move SAP S/4HANA data into Snowflake, with monitoring and alerts on Azure
-- 🏭 **Hands-on SAP**: about 2 years supporting S/4HANA EWM and ECC in live warehouse operations: UAT, SOPs and training for 30+ users
-- ⚙️ **Production backend**: main developer of an operations portal: FastAPI with 146 REST endpoints, Entra ID SSO and 1,800+ unit tests
-- 🤖 **AI on real data**: read-only MCP server secured with OAuth (Entra ID) that exposes ERP pipeline status to AI assistants
+I didn't take the straight road into software, and I think it shows in a good way: I've been the user, the trainer and the person on the phone with the client. Today I work where SAP, data and AI meet.
 
-> [!NOTE]
-> Recent win: parallel Snowflake reads took one page load from 30–44 s down to 9 s.
+I grew up in Seville 🇪🇸 and moved to Ireland 🇮🇪 to work, which taught me more about patience, rain and good coffee than any course could.
+
+> [!TIP]
+> What I enjoy most: taking a messy manual process, understanding it properly, and turning it into a clean, automated workflow with a UI that makes sense.
+
+**Off the clock:** 🎮 I make browser games ([BUG HUNTER](https://alvrich.vercel.app/game.html)) · 🏋️ I train most days · 📰 I read AI news every morning from a [radar I built](https://alvrich.vercel.app/ai-radar.html)
 
 > [!IMPORTANT]
-> Open to conversations about **SAP / ERP integration, data and full stack roles** in Ireland.
+> Have a messy process? Let's make it boring. Open to **SAP / ERP integration, data and full stack roles** in Ireland.
 
 <br clear="right" />
 
