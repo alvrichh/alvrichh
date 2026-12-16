@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Alvaro%20Rodriguez%20Molina&fontAlign=50&fontAlignY=38&color=gradient&customColorList=12,12,12,3&fontColor=ffffff&desc=Full%20Stack%20Developer%20-%20SAP%20%26%20ERP%20Integration%20-%20Data%20%26%20AI&descAlign=50&descAlignY=58" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Alvaro%20Rodriguez%20Molina&fontAlign=50&fontAlignY=38&color=gradient&customColorList=12,12,12,3&fontColor=ffffff&desc=Full%20Stack%20Developer%20-%20SAP%20and%20ERP%20Integration%20-%20Data%20and%20AI&descAlign=50&descAlignY=58" alt="Header banner" />
 </p>
 
 <h1 align="center">Hi, I'm Álvaro 👋</h1>
