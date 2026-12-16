@@ -89,9 +89,9 @@ I build software where business systems meet: SAP and ERP data, APIs, automation
 
 ### Tools & workflow
 <p>
-  <img src="https://skillicons.dev/icons?i=github,gitlab,bitbucket,postman,jira,figma,vscode,idea,pycharm,webstorm,npm,gradle&perline=12" alt="Tools and workflow" />
+  <img src="./assets/tools-icons.svg" alt="Tools and workflow" />
   <br />
-  <sub>GitHub · GitLab · Bitbucket · Postman · Jira · Figma · VS Code · IntelliJ IDEA · PyCharm · WebStorm · npm · Gradle</sub>
+  <sub>GitHub · GitLab · Bitbucket · Postman · Jira · Figma · VS Code · IntelliJ IDEA · Eclipse · PyCharm · WebStorm · npm · Gradle</sub>
 </p>
 
 ## Beyond code
