@@ -1,9 +1,9 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Alvaro%20Rodriguez%20Molina&fontAlign=50&fontAlignY=38&color=gradient&customColorList=12,12,12,3&fontColor=ffffff&desc=Full%20Stack%20Developer%20-%20SAP%20and%20ERP%20Integration%20-%20Data%20and%20AI&descAlign=50&descAlignY=58" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Alvaro%20Rodriguez%20Molina&fontAlign=50&fontAlignY=38&color=gradient&customColorList=12,12,12,3&fontColor=ffffff&desc=Software%20Engineer%20-%20SAP%20and%20ERP%20Integration%20-%20Data%20and%20AI&descAlign=50&descAlignY=58" alt="Header banner" />
 </p>
 
 <h1 align="center">Hi, I'm Álvaro 👋</h1>
-<h3 align="center">Full Stack Developer • SAP & ERP Integration • Data & AI</h3>
+<h3 align="center">Software Engineer • SAP & ERP Integration • Data & AI</h3>
 
 <p align="center">
   <a href="https://alvrich.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -22,11 +22,11 @@
 
 I build software where business systems meet: SAP and ERP data, APIs, automation and the tools people use every day in production.
 
-- 🔗 **SAP & ERP integration** — SAP CPI iFlows and scheduled loads that move SAP S/4HANA data into Snowflake, with monitoring and alerts on Azure
-- 🏭 **Hands-on SAP** — about 2 years supporting S/4HANA EWM and ECC in live warehouse operations: UAT, SOPs and training for 30+ users
-- ⚙️ **Production backend** — main developer of an operations portal: FastAPI with 146 REST endpoints, Entra ID SSO and 1,800+ unit tests
-- 📦 **Automation** — a Python platform that files customs declarations through HMRC's API and saves the team 2–3 hours a day
-- 🤖 **AI on real data** — read-only MCP server secured with OAuth (Entra ID) that exposes ERP pipeline status to AI assistants
+- 🔗 **SAP & ERP integration**: SAP CPI iFlows and scheduled loads that move SAP S/4HANA data into Snowflake, with monitoring and alerts on Azure
+- 🏭 **Hands-on SAP**: about 2 years supporting S/4HANA EWM and ECC in live warehouse operations: UAT, SOPs and training for 30+ users
+- ⚙️ **Production backend**: main developer of an operations portal: FastAPI with 146 REST endpoints, Entra ID SSO and 1,800+ unit tests
+- 📦 **Automation**: a Python platform that files customs declarations through HMRC's API and saves the team 2–3 hours a day
+- 🤖 **AI on real data**: read-only MCP server secured with OAuth (Entra ID) that exposes ERP pipeline status to AI assistants
 
 > [!NOTE]
 > Recent win: parallel Snowflake reads took one page load from 30–44 s down to 9 s.
