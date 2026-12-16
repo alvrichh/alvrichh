@@ -87,7 +87,7 @@ Software engineer working where **SAP, data and AI** meet.
 <p>
   <img src="./assets/tools-icons.svg" alt="Tools and workflow" />
   <br />
-  <sub>GitHub · GitLab · Bitbucket · Postman · Jira · Figma · VS Code · IntelliJ IDEA · Eclipse · PyCharm · WebStorm · npm · Gradle</sub>
+  <sub>GitHub · GitLab · Bitbucket · Postman · Jira · Figma · VS Code · IntelliJ IDEA · Eclipse · PyCharm · WebStorm · DBeaver · Render · npm · Gradle</sub>
 </p>
 
 ## Beyond code
