@@ -20,19 +20,15 @@
 
 ### About me
 
-I build the software that sits between **an operational problem** and the people living with it.
+Software engineer working where **SAP, data and AI** meet.
 
-I didn't take the straight road into software, and I think it shows in a good way: I've been the user, the trainer and the person on the phone with the client. Today I work where SAP, data and AI meet.
-
-I grew up in Seville 🇪🇸 and moved to Ireland 🇮🇪 to work, which taught me more about patience, rain and good coffee than any course could.
+- 🔗 **Integration**: connecting SAP S/4HANA and ERP systems with APIs, Azure and Snowflake
+- ⚙️ **Backend**: Python services (FastAPI, Flask) with Entra ID SSO, role-based access and automated tests
+- 🤖 **AI agents**: MCP servers and agents over business data, with read-only tools, approval gating and evaluations
+- 🛠️ **Automation**: replacing manual processes with scheduled, monitored workflows
 
 > [!TIP]
-> What I enjoy most: taking a messy manual process, understanding it properly, and turning it into a clean, automated workflow with a UI that makes sense.
-
-**Off the clock:** 🎮 I make browser games ([BUG HUNTER](https://alvrich.vercel.app/game.html)) · 🏋️ I train most days · 📰 I read AI news every morning from a [radar I built](https://alvrich.vercel.app/ai-radar.html)
-
-> [!IMPORTANT]
-> Have a messy process? Let's make it boring. Open to **SAP / ERP integration, data and full stack roles** in Ireland.
+> How I work: understand the messy manual process properly first, then turn it into a clean, automated workflow with a UI that makes sense.
 
 <br clear="right" />
 
