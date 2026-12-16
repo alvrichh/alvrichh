@@ -75,16 +75,23 @@ I build software where business systems meet: SAP and ERP data, APIs, automation
 
 ### Also worked with
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,django,js,nodejs,express,angular,html,css,sass,mysql,mongodb,aws,vercel,linux&perline=15" alt="Other languages, frameworks, data and cloud" />
+  <img src="https://skillicons.dev/icons?i=java,spring,django,js,nodejs,express,angular,html,css,sass,tailwind,bootstrap,mysql,mongodb,aws,vercel,linux&perline=17" alt="Other languages, frameworks, data and cloud" />
   <br />
-  <sub>Java · Spring Boot · Django · JavaScript · Node.js · Express · Angular · HTML · CSS · Sass · MySQL · MongoDB · AWS · Vercel · Linux</sub>
+  <sub>Java · Spring Boot · Django · JavaScript · Node.js · Express · Angular · HTML · CSS · Sass · Tailwind CSS · Bootstrap · MySQL · MongoDB · AWS · Vercel · Linux</sub>
+</p>
+
+### Also familiar with
+<p>
+  <img src="https://skillicons.dev/icons?i=php,hibernate,materialui,redis,sqlite,firebase,gcp,kubernetes,jenkins&perline=9" alt="Technologies I have tried" />
+  <br />
+  <sub>PHP · Hibernate · Material UI · Redis · SQLite · Firebase · Google Cloud · Kubernetes · Jenkins</sub>
 </p>
 
 ### Tools & workflow
 <p>
-  <img src="https://skillicons.dev/icons?i=github,gitlab,postman,jira,vscode,idea,pycharm,npm&perline=8" alt="Tools and workflow" />
+  <img src="https://skillicons.dev/icons?i=github,gitlab,bitbucket,postman,jira,figma,vscode,idea,pycharm,webstorm,npm,gradle&perline=12" alt="Tools and workflow" />
   <br />
-  <sub>GitHub · GitLab · Postman · Jira · VS Code · IntelliJ IDEA · PyCharm · npm</sub>
+  <sub>GitHub · GitLab · Bitbucket · Postman · Jira · Figma · VS Code · IntelliJ IDEA · PyCharm · WebStorm · npm · Gradle</sub>
 </p>
 
 ## Beyond code
