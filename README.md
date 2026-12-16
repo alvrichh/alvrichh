@@ -51,8 +51,9 @@ I build software where business systems meet: SAP and ERP data, APIs, automation
 ### What I use most
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi,flask,ts,react,azure,docker,postgresql,githubactions,git&perline=10" alt="Main stack" />
+  <br />
+  <sub>Python · FastAPI · Flask · TypeScript · React · Azure · Docker · PostgreSQL · GitHub Actions · Git</sub>
 </p>
-
 <p>
   <img src="https://img.shields.io/badge/SAP%20S%2F4HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP S/4HANA" />
   <img src="https://img.shields.io/badge/SAP%20CPI-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP CPI" />
@@ -74,7 +75,16 @@ I build software where business systems meet: SAP and ERP data, APIs, automation
 
 ### Also worked with
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,nodejs,mysql,mongodb&perline=6" alt="Other languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=java,spring,django,js,nodejs,express,angular,html,css,sass,mysql,mongodb,aws,vercel,linux&perline=15" alt="Other languages, frameworks, data and cloud" />
+  <br />
+  <sub>Java · Spring Boot · Django · JavaScript · Node.js · Express · Angular · HTML · CSS · Sass · MySQL · MongoDB · AWS · Vercel · Linux</sub>
+</p>
+
+### Tools & workflow
+<p>
+  <img src="https://skillicons.dev/icons?i=github,gitlab,postman,jira,vscode,idea,pycharm,npm&perline=8" alt="Tools and workflow" />
+  <br />
+  <sub>GitHub · GitLab · Postman · Jira · VS Code · IntelliJ IDEA · PyCharm · npm</sub>
 </p>
 
 ## Beyond code
